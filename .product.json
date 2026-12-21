@@ -1,0 +1,17 @@
+{
+ "repo": "refusal-balance",
+ "dist": "soi-refusal-balance",
+ "tool": "refusal_balance",
+ "version": "0.1.0",
+ "domain": "evals",
+ "study_date": "2026-12-20",
+ "slug": "refusal-balance",
+ "headline": "In simulation, cross-model refusal trade-offs misled more as intent reading varied",
+ "description": "In simulation, cross-model refusal trade-offs misled more as intent reading varied. From a Science of Insight case study.",
+ "topics": [
+  "llm-evaluation",
+  "ai-evaluation",
+  "science-of-insight"
+ ],
+ "case_url": "https://insight.agenticstandardmodel.ai/evals/2026-12-20/case/"
+}

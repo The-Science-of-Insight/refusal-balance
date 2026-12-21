@@ -1,0 +1,12 @@
+site_name: refusal-balance
+site_description: "In simulation, cross-model refusal trade-offs misled more as intent reading varied"
+site_url: https://the-science-of-insight.github.io/refusal-balance/
+repo_url: https://github.com/The-Science-of-Insight/refusal-balance
+repo_name: The-Science-of-Insight/refusal-balance
+theme:
+  name: material
+  features: [content.code.copy]
+markdown_extensions: [admonition, tables, pymdownx.superfences, {toc: {permalink: true}}]
+nav:
+  - Home: index.md
+  - How it was made: method.md
