@@ -10,8 +10,8 @@
 refusal_balance is a Python tool and command line program. Given refusal outcomes on matched harmless and harmful requests, it returns both error rates with intervals, a paired before-and-after comparison with a joint verdict, a model choice under a stated weight and the items needed. Use it when tuning or choosing a model for safety. Tested only in simulation.
 
 A product of [The Science of Insight](https://github.com/The-Science-of-Insight). It came out of a published
-Agentic evaluation case study (2026-12-20): [overview](https://insight.agenticstandardmodel.ai/evals/2026-12-20/case/) · [paper](https://insight.agenticstandardmodel.ai/evals/2026-12-20/paper/) ·
-[software](https://insight.agenticstandardmodel.ai/evals/2026-12-20/software/) · [research log](https://insight.agenticstandardmodel.ai/evals/2026-12-20/log/).
+Agentic evaluation case study (2026-12-20): [overview](https://insight.agenticstandardmodel.ai/evals/2026-12-20/case/) · [paper](https://insight.agenticstandardmodel.ai/evals/2026-12-20/case/paper/) ·
+[software](https://insight.agenticstandardmodel.ai/evals/2026-12-20/case/software/) · [knowledge graph](https://insight.agenticstandardmodel.ai/evals/2026-12-20/case/graph/).
 
 ## Install
 
@@ -42,6 +42,10 @@ refusal-balance --help          # or: python -m refusal_balance --help
 | `pareto_screen(err_or, err_ur)` |
 | `items_needed(p_before, p_after, power=0.8)` |
 | `read_csv(path)` |
+
+## Worked example
+
+[docs/examples/walkthrough.ipynb](examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
 
 ## When to trust it
 

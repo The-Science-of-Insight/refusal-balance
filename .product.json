@@ -1,6 +1,8 @@
 {
  "repo": "refusal-balance",
  "dist": "soi-refusal-balance",
+ "module": "refusal_balance",
+ "old_repo": "refusal-balance",
  "tool": "refusal_balance",
  "version": "0.1.0",
  "domain": "evals",
